@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estoque de peças</title>
+    <style>
+        table{
+            width: 400px;
+            border-collapse: collapse;
+        }
+
+        tbody > tr:nth-child(2n){
+            background-color: lightgray;
+        }
+
+        thead, tfoot{
+            background-color: gray;
+            border: 1px solid black;
+            color: white;
+        }
+
+        thead > tr > th{
+            position: sticky;
+            top: -1px;
+            background-color: gray;
+        }
+        
+        tr, td, th{
+            border: 1px solid black;
+            padding: 5px;
+        }
+
+        th{
+            font-size: 18px;
+        }
+
+        td.num{
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <h1>Estoque loja de informática</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Categória</th>
+                <th>Produto</th>
+                <th>Quantidade</th>
+                <th>Preço</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Periféricos</td>
+                <td>Mouse</td>
+                <td class="num">15</td>
+                <td class="num">60,00</td>
+            </tr>
+            <tr>
+                <td>Periféricos</td>
+                <td>Teclado</td>
+                <td class="num">10</td>
+                <td class="num">120,00</td>
+            </tr>
+            <tr>
+                <td>Periféricos</td>
+                <td>Headset</td>
+                <td class="num">8</td>
+                <td class="num">150,00</td>
+            </tr>
+            <tr>
+                <td>Periféricos</td>
+                <td>Webcam</td>
+                <td class="num">6</td>
+                <td class="num">130,00</td>
+            </tr>
+            <tr>
+                <td>Periféricos</td>
+                <td>Mousepad</td>
+                <td class="num">20</td>
+                <td class="num">35,00</td>
+            </tr>
+            <tr>
+                <td>Periféricos</td>
+                <td>Microfone</td>
+                <td class="num">5</td>
+                <td class="num">180,00</td>
+            </tr>
+            <tr>
+                <td>Componentes</td>
+                <td>Processador</td>
+                <td class="num">4</td>
+                <td class="num">900,00</td>
+            </tr>
+            <tr>
+                <td>Componentes</td>
+                <td>Placa-mãe</td>
+                <td class="num">5</td>
+                <td class="num">650,00</td>
+            </tr>
+            <tr>
+                <td>Componentes</td>
+                <td>Memória RAM</td>
+                <td class="num">12</td>
+                <td class="num">220,00</td>
+            </tr>
+            <tr>
+                <td>Componentes</td>
+                <td>SSD</td>
+                <td class="num">14</td>
+                <td class="num">280,00</td>
+            </tr>
+            <tr>
+                <td>Componentes</td>
+                <td>Fonte</td>
+                <td class="num">7</td>
+                <td class="num">320,00</td>
+            </tr>
+            <tr>
+                <td>Componentes</td>
+                <td>Gabinete</td>
+                <td class="num">6</td>
+                <td class="num">250,00</td>
+            </tr>
+            <tr>
+                <td>Componentes</td>
+                <td>Cooler</td>
+                <td class="num">18</td>
+                <td class="num">80,00</td>
+            </tr>
+            <tr>
+                <td>Monitores</td>
+                <td>Monitor 21"</td>
+                <td class="num">6</td>
+                <td class="num">600,00</td>
+            </tr>
+            <tr>
+                <td>Monitores</td>
+                <td>Monitor 24"</td>
+                <td class="num">8</td>
+                <td class="num">800,00</td>
+            </tr>
+            <tr>
+                <td>Monitores</td>
+                <td>Monitor 27"</td>
+                <td class="num">3</td>
+                <td class="num">1.300,00</td>
+            </tr>
+            <tr>
+                <td>Acessórios</td>
+                <td>Cabo HDMI</td>
+                <td class="num">30</td>
+                <td class="num">25,00</td>
+            </tr>
+            <tr>
+                <td>Acessórios</td>
+                <td>Adaptador Wi-Fi</td>
+                <td class="num">9</td>
+                <td class="num">70,00</td>
+            </tr>
+            <tr>
+                <td>Acessórios</td>
+                <td>Pen drive</td>
+                <td class="num">25</td>
+                <td class="num">40,00</td>
+            </tr>
+            <tr>
+                <td>Acessórios</td>
+                <td>Suporte para notebook</td>
+                <td class="num">11</td>
+                <td class="num">55,00</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th scope="colgroup">Quantidade total</th>
+                <td>222</td>
+                <th>Valor total</th>
+                <td>41.155,00</td>
+            </tr>
+        </tfoot>
+    </table>
+    <p>O controle de estoque é uma das tarefas mais importantes de uma loja de informática, porque é ele que mostra quais produtos estão disponíveis, quais estão acabando e quais precisam ser comprados novamente. Quando esse controle é feito com atenção, o vendedor consegue atender o cliente com mais rapidez e evita prometer um item que já não está na prateleira. Uma tabela bem organizada ajuda muito nesse trabalho, pois separa as informações em categorias, nomes, quantidades e preços, facilitando a leitura. Periféricos como mouses, teclados e headsets costumam sair com frequência, já que são usados todos os dias e podem se desgastar com o tempo. Componentes como processadores, placas-mãe, memórias e unidades de armazenamento exigem um cuidado maior, porque têm preços mais altos e precisam ser compatíveis entre si. Já os monitores ocupam bastante espaço e devem ser guardados em um local seguro, longe de quedas e de umidade. Os acessórios, por sua vez, são pequenos e baratos, mas podem se perder facilmente se não houver um lugar definido para cada um. Além de contar os produtos, é importante revisar os valores e registrar cada entrada e saída. Dessa forma, o responsável pela loja sabe quanto dinheiro está investido em mercadorias e consegue planejar as próximas compras. Com o tempo, esses registros também mostram quais itens vendem mais e quais ficam parados, o que permite criar promoções e organizar melhor o espaço. Um estoque em ordem economiza tempo, reduz prejuízos e deixa o atendimento muito mais confiável para todos.</p>
+    <p>O controle de estoque é uma das tarefas mais importantes de uma loja de informática, porque é ele que mostra quais produtos estão disponíveis, quais estão acabando e quais precisam ser comprados novamente. Quando esse controle é feito com atenção, o vendedor consegue atender o cliente com mais rapidez e evita prometer um item que já não está na prateleira. Uma tabela bem organizada ajuda muito nesse trabalho, pois separa as informações em categorias, nomes, quantidades e preços, facilitando a leitura. Periféricos como mouses, teclados e headsets costumam sair com frequência, já que são usados todos os dias e podem se desgastar com o tempo. Componentes como processadores, placas-mãe, memórias e unidades de armazenamento exigem um cuidado maior, porque têm preços mais altos e precisam ser compatíveis entre si. Já os monitores ocupam bastante espaço e devem ser guardados em um local seguro, longe de quedas e de umidade. Os acessórios, por sua vez, são pequenos e baratos, mas podem se perder facilmente se não houver um lugar definido para cada um. Além de contar os produtos, é importante revisar os valores e registrar cada entrada e saída. Dessa forma, o responsável pela loja sabe quanto dinheiro está investido em mercadorias e consegue planejar as próximas compras. Com o tempo, esses registros também mostram quais itens vendem mais e quais ficam parados, o que permite criar promoções e organizar melhor o espaço. Um estoque em ordem economiza tempo, reduz prejuízos e deixa o atendimento muito mais confiável para todos.</p>
+</body>
+</html>
